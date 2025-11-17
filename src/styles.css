@@ -1,0 +1,24 @@
+:root{
+  --bg: #fbfdff;
+  --card: #ffffff;
+  --muted: #555;
+  --accent: #0b74de;
+}
+
+*{box-sizing:border-box}
+body,html,#root{height:100%;margin:0;background:var(--bg);font-family:Inter,Segoe UI,Roboto,"Helvetica Neue",Arial}
+.container{max-width:900px;margin:0 auto;padding:2rem}
+.header{background:linear-gradient(90deg,#eaf4ff,#ffffff);padding:3rem 1rem;text-align:center;border-bottom:1px solid #eee}
+.title{margin:0;font-size:2.2rem}
+.tagline{margin-top:.5rem;color:var(--muted)}
+
+.section{margin:2.5rem 0}
+.section h2{margin:0 0 1rem 0;color:var(--accent)}
+.section p{color:var(--muted);line-height:1.6}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 6px 20px rgba(10,10,20,0.04)}
+.skills-list{display:flex;gap:.75rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.skills-list li{background:#eef6ff;padding:.5rem .75rem;border-radius:6px;color:#034a80}
+
+.footer{text-align:center;padding:1.25rem;color:#999;border-top:1px solid #f0f0f0;margin-top:2rem}
